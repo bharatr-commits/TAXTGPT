@@ -1,0 +1,107 @@
+{
+  "version": "2.0.0",
+  "creation_date": "2024-02-23",
+  "components": {
+    "router": {
+      "method": "rule_based_keywords",
+      "sql_keywords": [
+        "total",
+        "sum",
+        "average",
+        "mean",
+        "count",
+        "how many",
+        "by state",
+        "by year",
+        "by category",
+        "aggregate",
+        "all",
+        "list all",
+        "group by"
+      ],
+      "rag_keywords": [
+        "what is",
+        "explain",
+        "definition",
+        "describe",
+        "rule",
+        "requirement",
+        "qualify",
+        "eligible",
+        "allowed",
+        "permitted",
+        "can i",
+        "should i"
+      ],
+      "default_route": "rag"
+    },
+    "sql_executor": {
+      "database": "tax_returns (5,000 records)",
+      "text_to_sql_model": "gpt-4",
+      "improvements": {
+        "category_normalization": true,
+        "case_insensitive_matching": true,
+        "null_validation": true
+      },
+      "normalization_maps": {
+        "entity_types": [
+          "individual",
+          "individuals",
+          "person",
+          "people",
+          "corporation",
+          "corporations",
+          "corp",
+          "corporate",
+          "partnership",
+          "partnerships",
+          "s-corp",
+          "s corp",
+          "scorp"
+        ],
+        "filing_statuses": [
+          "single",
+          "married filing jointly",
+          "married jointly",
+          "mfj",
+          "married filing separately",
+          "married separately",
+          "mfs",
+          "head of household",
+          "hoh"
+        ]
+      }
+    },
+    "rag_retriever": {
+      "method": "production_retriever",
+      "vector_store": "FAISS (17 sections)",
+      "embedding_model": "text-embedding-ada-002",
+      "reranking": {
+        "definition_boost": 1.3,
+        "procedural_penalty": 0.5
+      }
+    },
+    "llm": {
+      "model": "gpt-4",
+      "temperature": 0.0
+    }
+  },
+  "test_results": {
+    "total_tests": 5,
+    "passed": 5,
+    "success_rate": 1.0,
+    "routing_accuracy": 1.0,
+    "sql_path_working": true,
+    "rag_path_working": true,
+    "breakdown": {
+      "sql_tests": {
+        "passed": 2,
+        "total": 2
+      },
+      "rag_tests": {
+        "passed": 3,
+        "total": 3
+      }
+    }
+  }
+}

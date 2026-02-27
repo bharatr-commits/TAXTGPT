@@ -1,0 +1,102 @@
+{
+  "version": "3.0.0",
+  "creation_date": "2024-02-23",
+  "system_name": "TaxGPT with Multi-Intent Orchestration",
+  "components": {
+    "query_decomposer": {
+      "method": "llm_powered",
+      "model": "gpt-4",
+      "capabilities": [
+        "multi_intent_detection",
+        "query_decomposition",
+        "conjunction_analysis"
+      ]
+    },
+    "router": {
+      "method": "rule_based_keywords",
+      "scope": "per_sub_query",
+      "sql_keywords": [
+        "total",
+        "sum",
+        "average",
+        "mean",
+        "count",
+        "how many",
+        "by state",
+        "by year",
+        "aggregate"
+      ],
+      "rag_keywords": [
+        "what is",
+        "explain",
+        "definition",
+        "rule",
+        "requirement",
+        "qualify",
+        "eligible"
+      ]
+    },
+    "sql_executor": {
+      "database": "tax_returns (5,000 records)",
+      "text_to_sql_model": "gpt-4",
+      "features": {
+        "case_insensitive_matching": true,
+        "category_normalization": true,
+        "null_validation": true
+      }
+    },
+    "rag_retriever": {
+      "method": "production_retriever",
+      "vector_store": "FAISS (17 sections)",
+      "embedding_model": "text-embedding-ada-002",
+      "reranking": {
+        "definition_boost": 1.3,
+        "procedural_penalty": 0.5
+      }
+    },
+    "result_merger": {
+      "method": "structured_combination",
+      "source_attribution": true,
+      "maintains_order": true
+    }
+  },
+  "test_results": {
+    "phase_1_rag": {
+      "passed": 4,
+      "total": 4,
+      "rate": 1.0
+    },
+    "phase_2_routing_sql": {
+      "passed": 5,
+      "total": 5,
+      "rate": 1.0
+    },
+    "phase_3_orchestration": {
+      "passed": 4,
+      "total": 4,
+      "rate": 1.0
+    },
+    "total": {
+      "passed": 13,
+      "total": 13,
+      "rate": 1.0
+    }
+  },
+  "capabilities": {
+    "single_intent_sql": true,
+    "single_intent_rag": true,
+    "multi_intent_hybrid": true,
+    "automatic_decomposition": true,
+    "cross_source_integration": true
+  },
+  "validated_queries": {
+    "single_intent": [
+      "What is the standard deduction for single filers in 2023?",
+      "Average taxable income by state"
+    ],
+    "multi_intent": [
+      "Total tax owed by corporations in 2023, and maximum child tax credit for 2023",
+      "How many taxpayers in California, and filing requirements for dependents"
+    ]
+  }
+}

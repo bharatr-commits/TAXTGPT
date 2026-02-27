@@ -1,0 +1,62 @@
+[
+  {
+    "section_name": "General",
+    "summary": "This section covers the instructions for filing Form 1040 or Form 1040-SR for the tax year 2023, including the requirements for filing and where to file. It applies to individuals who need to file their taxes and may need to complete additional schedules depending on their circumstances. It also provides information on the Taxpayer Advocate Service, Low Income Taxpayer Clinics, and the Affordable Care Act requirements for reconciling advance payments of the Premium Tax Credit.",
+    "num_chunks": 52,
+    "page_range": "1-113"
+  },
+  {
+    "section_name": "If line 15 If line 15 If line 15",
+    "summary": "This section outlines the tax rates for different income levels for single filers, married filers filing jointly, married filers filing separately, and heads of household. The tax rates increase as income levels increase, with specific tax amounts listed for each income bracket. This section applies to individuals who are filing their federal income taxes and need to determine their tax liability based on their taxable income. It also includes a note that the column must be used by qualifying surviving spouses.",
+    "num_chunks": 12,
+    "page_range": "65-76"
+  },
+  {
+    "section_name": "Exception to time lived with you.",
+    "summary": "This section of the tax document covers exceptions to the time lived with you for claiming dependents on your tax return. It outlines rules for temporary absences, such as for school, vacation, or military service, and who qualifies as a dependent in special circumstances. It applies to individuals who are responsible for the tax on their own income and who may be able to file as head of household if they meet certain criteria, such as having a child living with them. The section also addresses financial interests in digital assets and rules for qualifying surviving spouses.",
+    "num_chunks": 2,
+    "page_range": "14-15"
+  },
+  {
+    "section_name": "\u2605 Use this column if your filing status is married filing separately and you qualify to claim the EIC. See the instructions for line 27.",
+    "summary": "This section of the tax document covers the Earned Income Credit (EIC) for individuals filing as married filing separately. It provides specific guidelines for claiming the EIC based on income levels and the number of qualifying children with valid Social Security Numbers. The rules outline the credit amount based on income thresholds and the eligibility criteria for claiming the credit. This section applies to individuals who are married filing separately and qualify for the EIC.",
+    "num_chunks": 2,
+    "page_range": "55-56"
+  },
+  {
+    "section_name": "Dependents, Qualifying Child for Instructions for Schedule 3 . . . . . . . . . . . . 102",
+    "summary": "This section covers the rules and requirements for claiming dependents, qualifying children for the Child Tax Credit, and the Credit for Other Dependents. It applies to individuals who are filing their taxes and may have dependents that qualify for these credits. The section also includes information on total income, adjusted gross income, federal income tax categories, outlays for fiscal year 2022, payments, refunds, and amounts owed. It provides guidance on how to properly claim these credits and deductions on Schedule 3 of the tax return.",
+    "num_chunks": 1,
+    "page_range": "2-2"
+  },
+  {
+    "section_name": "until April 17, 2024, because of the Pa- \u2022 Line 13c will be used to report the lic safety officers. Eligible retired pub-",
+    "summary": "This section covers the extension of the tax filing deadline until April 17, 2024, due to Patriots' Day and Emancipation Day holidays. It also discusses the increase in the standard deduction amount for all filers in 2023, with specific amounts listed. Additionally, it mentions the credits for qualified sick and family leave wages, as well as an exception to the 10% additional tax for eligible retired public safety officers. This information applies to individuals filing their taxes for the 2023 tax year.",
+    "num_chunks": 1,
+    "page_range": "6-6"
+  },
+  {
+    "section_name": "ing surviving spouse\u2014$27,700. line 13z. See Schedule H (Form 1040) to the 10% additional tax for early distri-",
+    "summary": "This section covers changes to tax credits and deductions for individuals, including an increase in the additional child tax credit amount to $1,600 per qualifying child and the introduction of the clean vehicle credit. It also discusses rules for self-employed health insurance deductions and distributions from retirement plans in connection with declared disasters or for certain firefighters. These changes apply to individuals who are filing as head of household or surviving spouse and may impact their tax liability and deductions.",
+    "num_chunks": 1,
+    "page_range": "6-6"
+  },
+  {
+    "section_name": "ule 3, line 6f. For more information, see one-time election. Beginning in 2023, implement a Direct File pilot during the",
+    "summary": "This section covers the one-time election for a Direct File pilot program starting in 2023 for the 2024 filing season. Eligible taxpayers can make a one-time distribution up to $50,000 from a retirement account to charities through specific trusts. This credit is available for previously owned clean vehicles acquired and placed in service after 2022. The Direct File pilot program allows eligible taxpayers in participating states with relatively simple tax returns to prepare and electronically file their federal tax returns directly with the IRS for free.",
+    "num_chunks": 1,
+    "page_range": "6-6"
+  },
+  {
+    "section_name": "Even if you do not otherwise tions.",
+    "summary": "This section covers the requirement to file a tax return to get a refund of federal income tax withheld, even if you do not have to file otherwise. It applies to resident aliens who may qualify for certain tax treaty benefits. Nonresident aliens and dual-status aliens must also file if certain conditions apply. There are specific rules for reconciling advance payments of the premium tax credit, and an automatic 6-month extension to file can be obtained by filing Form 4868. Failure to pay taxes by the original due date may result in interest and penalties.",
+    "num_chunks": 1,
+    "page_range": "8-8"
+  },
+  {
+    "section_name": "1. You owe any special taxes, including any of the following (see the instructions for Schedule 2).",
+    "summary": "This section covers various special taxes that may be owed, including alternative minimum tax, additional taxes on retirement accounts, household employment taxes, unreported social security and Medicare taxes, recapture taxes, and more. It applies to individuals who received certain distributions, had self-employment earnings, received wages from a tax-exempt organization, received advance payments of the premium tax credit, or are required to include amounts in income under section 965. The section also provides information on where to find additional forms and resources on IRS.gov.",
+    "num_chunks": 1,
+    "page_range": "11-11"
+  }
+]
